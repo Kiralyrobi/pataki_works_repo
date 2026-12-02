@@ -1,0 +1,41 @@
+body{
+  text-align: center;
+  background-image: url(./képek/Háttér.jpg);
+}
+.fooldal{
+  border: 3px solid black;
+  border-radius: 30px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 150px;
+  background-color: rgba(169, 228, 228, 0.5) ; 
+}
+.cimke{
+  margin-top: 40px;
+}
+.gombok{
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  
+}
+.szoveg{
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.arajanlatgomb{
+  background-color: rgb(250, 250, 13, 0.75);
+  padding: 10px;
+  border-radius: 10px;
+}
+.rexgomb{
+  background-color: rgb(250, 250, 13, 0.75);
+  padding: 10px;
+  border-radius: 10px;
+}
+.Header{
+  display: flex;
+  text-align: center;
+}
