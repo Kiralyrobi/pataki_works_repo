@@ -5,11 +5,12 @@ export default function FoOldal() {
         <header className="Header">
             <img src="./képek/névkép.png" alt="NévKép" />
             <div className="gombok">
+                <a href="#referenciamunkak" className="referenciakepek">Referencia képek</a>
                 <a href="#arajanlatkeres" className="arajanlatgomb">Árajánlatot kérek</a>
                 <a href="#rex" className="rexgomb">Rex Biztonsági szolgálat</a>
             </div>
             <div className="TelefonGomb">
-                <a href="#telefonhivas" ><p className="hivjonmost">Hívjon most</p><p className="telefonszam">06 30 908 9158</p></a>
+                <a href="#telefonhivas" className="azonnalihivas"><p className="hivjonmost">Hívjon most</p><p className="telefonszam">06 30 908 9158</p></a>
             </div>
         </header>
         <div className="emergency">
