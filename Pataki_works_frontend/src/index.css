@@ -1,3 +1,4 @@
+
 body{
   background-color: rgb(12, 25, 41);
   background-size: cover;
@@ -7,7 +8,8 @@ body{
   min-height: 100vh;
   margin: 0;
 }
-.fooldal{
+
+  .fooldal{
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -134,15 +136,22 @@ body{
 }
 
 .Header{
+  position: sticky; 
+  top: 0;
+  z-index: 100;
   display: flex;
   text-align: center;
-  background-color: rgb(161, 161, 161) ;
+  background-color: rgb(255, 255, 255) ;
   justify-content: space-between;
   align-items:center;
   padding: 10px 24px;
   gap: 20px;
   flex-wrap: wrap;
+  transition: background-color 0.25s ease, backdrop-filter 0.25s ease, color 0.25s ease;  
+}
 
+.fejleckep{
+  width: 400px;
 }
 .TelefonGomb{
   background-color: rgb(122, 157, 255);
@@ -180,24 +189,23 @@ body{
   text-decoration: none;
 }
 .emergency{
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 0.25s ease, opacity 0.25s ease;
   align-items: center;
   box-sizing: border-box;
   color: rgb(18,24,31);
   display: flex;
-  flex-direction: column;
   flex-wrap: wrap;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   height: auto;
   justify-content: center;
   line-height: 25px;
-  margin-bottom: 0px;
-  margin-top: 0px;
-  margin-left: 0px;
-  margin-right: 0px;
-  padding-bottom:10px ;
+  margin: 0;
+  padding-bottom:5px ;
   padding-left: 24px;
   padding-right: 24px;
-  padding-top: 10px;
+  padding-top: 5px;
   row-gap: 10px;
   text-align: center;
   background-color: red;
@@ -209,14 +217,13 @@ body{
   display: block;
   font-family: Inter, sans-serif;
   font-size: 14px;
-  height: 40px;
   line-height: 20px;
   margin: 0px;
   padding: 0px;
   text-align: center;
-  width: 400px;
 }
 .emergencygomb{
+  margin-left: 10px;
   background-attachment: scroll;
   background-clip: border-box;
   background-color: rgb(10, 20, 32);
@@ -225,7 +232,7 @@ body{
   background-size: auto;
   box-sizing: border-box;
   color: rgb(255, 255, 255);
-  margin: 0px;
+
   padding-bottom: 7px;
   padding-left:16px ;
   padding-right: 16px;
@@ -239,3 +246,4 @@ body{
   font-family: Georgia, 'Times New Roman', Times, serif;
   border-radius: 15px;
 }
+

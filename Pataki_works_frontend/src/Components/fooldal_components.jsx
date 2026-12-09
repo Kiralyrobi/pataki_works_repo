@@ -1,9 +1,13 @@
+import { useFejlecGorgetes } from "../hooks/gorgetes";
+
+
 export default function FoOldal() {
+    const gorgetes = useFejlecGorgetes(40);
   return (
     <>
     <section className="fejlec">
-        <header className="Header">
-            <img src="./képek/névkép.png" alt="NévKép" />
+        <header className={`Header ${gorgetes? "gorgetett" : ""}`}>
+            <img src="./képek/Canva - logo kicsi.png" alt="NévKép" className="fejleckep" />
             <div className="gombok">
                 <a href="#referenciamunkak" className="referenciakepek">Referencia képek</a>
                 <a href="#arajanlatkeres" className="arajanlatgomb">Árajánlatot kérek</a>
@@ -13,7 +17,7 @@ export default function FoOldal() {
                 <a href="#telefonhivas" className="azonnalihivas"><p className="hivjonmost">Hívjon most</p><p className="telefonszam">06 30 908 9158</p></a>
             </div>
         </header>
-        <div className="emergency">
+        <div className={`emergency ${gorgetes ? "rejtett" : ""}`}>
             <span className="emergency-text"> 
                 <strong>Vészhelyzet?  </strong>
                 Nincs áram a házban, szikrázik égett szagot érez? 1-2 órán belül a helyszínen vagyok.
